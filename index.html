@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🌤️ Weather Dashboard</h1>
+    <p>Check your city weather here!</p>
+
+    <div class="search-box">
+        <input id="cityInput" type="text" placeholder="Enter city name">
+        <button id="searchBtn">Search</button>
+    </div>
+
+    <div class="weather-card">
+        <h2 id="city">Coimbatore</h2>
+        <h1 id="temperature">30°C</h1>
+        <p id="condition">Sunny</p>
+        <p id="wind">Wind Speed: 12 km/h</p>
+        <p id="humidity">Humidity: 65%</p>
+        <button id="unitBtn">Switch to °F</button>
+    </div>
+
+    <div class="forecast">
+        <h2>7 Days Forecast</h2>
+        <div id="forecastContainer"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
