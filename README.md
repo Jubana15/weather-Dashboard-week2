@@ -1,32 +1,52 @@
-Weather Dashboard 🌤️
+🌤️ Weather Dashboard
 
-Project Overview
+📌 About the Project
 
-This project is a Weather Dashboard developed using HTML, CSS, and JavaScript.
+Weather Dashboard is a simple and user-friendly web application developed using HTML, CSS, and JavaScript.
 
-Features
+This project displays weather-related information with an attractive and responsive user interface.
 
-- Displays weather information.
-- Simple and user-friendly interface.
-- Responsive design.
-- JavaScript-based weather data rendering.
+✨ Features
 
-Technologies Used
+- Attractive user interface
+- Responsive web design
+- Weather information display
+- Simple and easy navigation
+- Interactive website
 
-- HTML
-- CSS
+🛠️ Technologies Used
+
+- HTML5
+- CSS3
 - JavaScript
 
-Project Files
+📂 Project Structure
 
-- "index.html" – Main webpage
-- "style.css" – Styling
+- "index.html" – Main HTML webpage
+- "style.css" – CSS styling
 - "script.js" – JavaScript functionality
 
-Project Name
+🌐 Live Demo
 
-Weather Dashboard – Week 2 Internship Project
+http://jubana15.github.io/weather-Dashboard-week2/
 
-Author
+🎯 Project Details
 
-Jubana15
+- Project Name: Weather Dashboard
+- Project Type: Internship Project
+- Week: Week 2
+- Developer: Jubana Sarmu
+
+📚 Learning Outcomes
+
+- Learned HTML structure.
+- Improved CSS styling skills.
+- Practiced JavaScript.
+- Learned to upload projects using GitHub.
+- Learned to deploy a website using GitHub Pages.
+
+📝 Conclusion
+
+This project helped me improve my web development skills and gain practical experience in creating and deploying a website.
+
+Thank you!
